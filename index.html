@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    
+
+
+    <style>
+        body{
+            background-color: rgb(8, 10, 35);
+            color: white;
+        }
+
+        .navbar{
+            background-color: rgb(32, 36, 43) !important;
+        }
+
+        .navbar-brand h3{
+            font-size: 22px;
+            margin: 0;
+        }
+
+        .nav-link{
+            font-size: 17px;
+            margin-left: 8px;
+        }
+
+        section{
+            background-color: rgb(8, 10, 35);
+            padding: 70px 0;
+        }
+
+        #home{
+            min-height: 620px;
+            display: flex;
+            align-items: center;
+        }
+
+        #home img{
+            width: 300px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        #home h2{
+            font-size: 40px;
+            font-weight: 600;
+        }
+
+        #home p{
+            font-size: 17px;
+            letter-spacing: 1px;
+        }
+
+        .title{
+            text-align: center;
+            margin-bottom: 40px;
+            font-weight: 600;
+        }
+
+        .about-box{
+            background-color: rgb(20, 24, 65);
+            border: 1px solid rgb(40, 45, 100);
+            border-radius: 8px;
+            padding: 25px;
+        }
+
+        .about-box ul{
+            font-size: 20px;
+            font-weight: 500;
+        }
+
+        .skill-card{
+            background-color: rgb(20, 24, 65);
+            border: 1px solid rgb(40, 45, 100);
+            color: white;
+            transition: 0.4s;
+            overflow: hidden;
+        }
+
+        .skill-card .card-header{
+            background-color: rgb(42, 52, 130);
+        }
+
+        .skill-card img{
+            height: 180px;
+            object-fit: contain;
+            transition: 0.4s;
+        }
+
+        .skill-card:hover{
+            transform: translateY(-10px);
+            box-shadow: 0 0 25px rgba(13, 110, 253, 0.5);
+            border-color: rgb(13, 110, 253);
+        }
+
+        .skill-card:hover img{
+            transform: scale(1.12) rotate(3deg);
+        }
+
+        .project-card{
+            background-color: rgb(20, 24, 65);
+            border: 1px solid rgb(40, 45, 100);
+            color: white;
+            border-radius: 7px;
+            padding: 12px;
+            height: 100%;
+        }
+
+        .project-card img{
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .project-card h5{
+            margin-top: 15px;
+            font-size: 17px;
+            font-weight: 600;
+        }
+
+        .project-card p{
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        .contact-box{
+            background-color: rgb(20, 24, 65);
+            border: 1px solid rgb(40, 45, 100);
+            border-radius: 7px;
+            padding: 40px;
+            text-align: center;
+        }
+
+        footer{
+            background-color: rgb(20, 24, 65);
+            text-align: center;
+            padding: 20px;
+            color: white;
+        }
+
+        @media(max-width: 768px){
+            #home{
+                text-align: center;
+                padding-top: 30px;
+            }
+
+            #home .left-text{
+                text-align: center !important;
+                padding-top: 20px !important;
+                margin-bottom: 40px;
+            }
+
+            #home h2{
+                font-size: 32px;
+            }
+
+            #home img{
+                width: 260px;
+                height: 310px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#"><h3>My Portfolio</h3></a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#project">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="fa-solid fa-user"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 col-12 left-text" style="padding-top: 100px; text-align: left; color: white;">
+                    <h2>Hello, I'm Bunchhorng</h2>
+                    <p>
+                        I am a Web Developer who creates modern websites using HTML, CSS,
+                        Bootstrap and JavaScript.
+                    </p>
+                    <a href="#project" class="btn btn-primary">View Projects</a>
+                </div>
+
+                <div class="col-lg-6 col-12 text-center">
+                    <img src="photo_2026-06-03_09-47-13.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h1 class="title">About Me</h1>
+
+        <div class="container">
+            <div class="about-box">
+                <ul>
+                    <li>Full Name: Chhun Bunchhorng</li>
+                    <li>Gender: Male</li>
+                    <li>Date Of Birth: 2007</li>
+                    <li>Nation: Cambodia</li>
+                </ul>
+
+                <p>
+                    I am a passionate web developer with experience in creating responsive
+                    websites and user-friendly interfaces. I enjoy designing clean layouts,
+                    building simple websites, and improving my coding skills.
+                </p>
+            </div>
+        </div>
+
+        <h1 class="title mt-5">My Skill</h1>
+
+        <div class="container pt-4">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-6 py-4">
+                    <div class="card skill-card h-100">
+                        <div class="card-header text-center text-light">
+                            <h3>HTML</h3>
+                        </div>
+                        <div class="card-body text-center">
+                            <img class="w-100" src="the-html5-logo-with-the-number-5-in-the-center-free-png.webp" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-6 py-4">
+                    <div class="card skill-card h-100">
+                        <div class="card-header text-center text-light">
+                            <h3>CSS</h3>
+                        </div>
+                        <div class="card-body text-center">
+                            <img class="w-100" src="css-icon.webp" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-6 py-4">
+                    <div class="card skill-card h-100">
+                        <div class="card-header text-center text-light">
+                            <h3>BOOTSTRAP</h3>
+                        </div>
+                        <div class="card-body text-center">
+                            <img class="w-100" src="Bootstrap_logo.svg.png" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-6 py-4">
+                    <div class="card skill-card h-100">
+                        <div class="card-header text-center text-light">
+                            <h3>JAVASCRIPT</h3>
+                        </div>
+                        <div class="card-body text-center">
+                            <img class="w-100" src="javascript-logo.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="project">
+        <h1 class="title">Projects</h1>
+
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                    <div class="card h-100">
+                        <img src="0188e8d58890be5b2ac23d15107b4b9c.jpg" alt="">
+                        <h5 style="text-align: center;">Project 1</h5>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                    <div class="card h-100">
+                        <img src="95be2a461518ca4762917bb7c70588fa.jpg" alt="">
+                        <h5 style="text-align: center;">Project 2</h5>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                    <div class="card h-100">
+                        <img src="bb3023eb7ab8cce5686e2055830e3544.jpg" alt="">
+                        <h5 style="text-align: center;">Project 3</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <div class="contact-box">
+                <h1>Contact Me</h1>
+                <p>Email: bunchhorng@gmail.com</p>
+                <p>Phone Number: +855 38756205</p>
+                <button class="btn btn-primary">Send Message</button>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
